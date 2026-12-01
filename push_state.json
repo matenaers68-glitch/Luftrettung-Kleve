@@ -1,1 +1,18 @@
-{}
+{
+  "3e0a32": {
+    "timestamp": "2026-12-01T19:44:51.528739+00:00",
+    "segment_id": "3e0a32-20261201T194451",
+    "reason": "neuer Flug erstmals innerhalb 30 km erkannt",
+    "name": "BPO160",
+    "distance_km": 19.4,
+    "location": {
+      "display": "Emmerich am Rhein, Riethsteege",
+      "road": "Riethsteege",
+      "house_number": null,
+      "city": "Emmerich am Rhein",
+      "postcode": "46446",
+      "county": "Kreis Kleve",
+      "country": "Deutschland"
+    }
+  }
+}
