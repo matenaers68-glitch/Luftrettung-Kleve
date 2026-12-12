@@ -2932,5 +2932,23 @@
     "minimum_distance_km": 68.8,
     "inside_30km": false,
     "status": "needs_identification"
+  },
+  "3de0bf": {
+    "identity": "3de0bf",
+    "hex": "3de0bf",
+    "registration": "",
+    "callsign": "DHFJB",
+    "type": "",
+    "category": "A7",
+    "description": "",
+    "operator": "",
+    "first_seen": "2026-12-12T10:36:38.978727+00:00",
+    "last_seen": "2026-12-12T10:36:38.978727+00:00",
+    "last_lat": 51.656598,
+    "last_lon": 7.293015,
+    "last_distance_km": 78.2,
+    "minimum_distance_km": 78.2,
+    "inside_30km": false,
+    "status": "needs_identification"
   }
 }
