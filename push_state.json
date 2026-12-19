@@ -1,1 +1,18 @@
-{}
+{
+  "484a91": {
+    "timestamp": "2026-12-19T20:17:22.669066+00:00",
+    "segment_id": "484a91-20261219T201722",
+    "reason": "neuer Flug erstmals innerhalb 30 km erkannt",
+    "name": "Politie 01",
+    "distance_km": 24.9,
+    "location": {
+      "display": "Malden, Kluissestraat",
+      "road": "Kluissestraat",
+      "house_number": null,
+      "city": "Malden",
+      "postcode": "6581 KN",
+      "county": null,
+      "country": "Nederland"
+    }
+  }
+}
