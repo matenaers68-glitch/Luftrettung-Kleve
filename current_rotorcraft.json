@@ -1,54 +1,7 @@
 {
-  "updated": "2026-12-19T20:17:22.669066+00:00",
+  "updated": "2026-12-19T23:07:54.025084+00:00",
   "version": "4.8",
   "action_radius_km": 30,
   "background_radius_km": 80,
-  "aircraft": [
-    {
-      "timestamp": "2026-12-19T20:17:22.669066+00:00",
-      "identity": "484a91",
-      "segment_id": "484a91-20261219T201722",
-      "hex": "484a91",
-      "registration": "PH-PXA",
-      "callsign": "ZXP01",
-      "name": "Politie 01",
-      "classification": "police",
-      "classification_source": "aircraft_db",
-      "service": "Politiehelikopter EC135",
-      "station": "Dienst Luchtvaartpolitie",
-      "country": "Niederlande",
-      "operator": "",
-      "description": "",
-      "type": "EC35",
-      "category": "A7",
-      "lat": 51.801794,
-      "lon": 5.857086,
-      "location": {
-        "display": "Malden, Kluissestraat",
-        "road": "Kluissestraat",
-        "house_number": null,
-        "city": "Malden",
-        "postcode": "6581 KN",
-        "county": null,
-        "country": "Nederland"
-      },
-      "distance_km": 24.9,
-      "inside_30km": true,
-      "relevant": true,
-      "altitude_ft": 2750,
-      "ground_speed": 83.1,
-      "track": 177.24,
-      "movement_bearing": null,
-      "movement_direction": null,
-      "distance_change_km": null,
-      "approaching_goch": null,
-      "first_seen": "2026-12-19T20:17:22.669066+00:00",
-      "first_seen_distance_km": 24.9,
-      "minimum_distance_km": 24.9,
-      "entered_30km": "2026-12-19T20:17:22.669066+00:00",
-      "new_flight": true,
-      "push_reason": "neuer Flug erstmals innerhalb 30 km erkannt",
-      "last_seen": "2026-12-19T20:17:22.669066+00:00"
-    }
-  ]
+  "aircraft": []
 }
